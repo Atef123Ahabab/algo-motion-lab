@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Algo-Motion Lab Pro</title>
+  <link rel="stylesheet" href="/src/styles/main.css" />
+  <link rel="stylesheet" href="/src/styles/animations.css" />
+  <link rel="stylesheet" href="/src/styles/algo-viz.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#top" class="logo"><span>◆</span> ALGO-MOTION LAB</a>
+    <div class="nav-links">
+      <a href="#motion">Motion</a>
+      <a href="#algo">Algo-Viz</a>
+      <a href="#learn">Learn</a>
+    </div>
+    <div class="nav-right"><span class="status-dot"></span><span>ADVANCED LAB</span></div>
+  </nav>
+
+  <header id="top" class="hero">
+    <div class="eyebrow">VISUALIZE · ANIMATE · UNDERSTAND</div>
+    <h1 class="hero-title" data-split>Animate Algorithms</h1>
+    <p class="hero-sub">An advanced, GSAP-powered sandbox for mastering motion design and algorithmic logic simultaneously.</p>
+    <div class="hero-actions">
+      <a href="#motion" class="btn">Explore Motion →</a>
+      <a href="#algo" class="btn btn-ghost">Try Algo-Viz →</a>
+    </div>
+  </header>
+
+  <section id="motion" class="section">
+    <div class="section-head">
+      <div class="eyebrow">01 · MOTION LAB</div>
+      <h2>GSAP in motion</h2>
+      <p>Mastering timelines, scroll-triggers, and 60fps DOM manipulation.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><span class="card-num">01</span><h3>Timelines</h3><p>Chaining complex tweens with precise offset timing.</p></div>
+      <div class="card"><span class="card-num">02</span><h3>ScrollTrigger</h3><p>Syncing animations directly to the user's scroll velocity.</p></div>
+      <div class="card"><span class="card-num">03</span><h3>Stagger</h3><p>Sequential animation of multiple DOM elements.</p></div>
+      <div class="card"><span class="card-num">04</span><h3>DOM Control</h3><p>Dynamic node creation and manipulation at runtime.</p></div>
+    </div>
+    <div class="motion-extras">
+      <div class="counter-card"><h3 class="counter" id="counter" data-target="1500">0</h3><p>ANIMATIONS DEPLOYED</p></div>
+      <button id="cta" class="btn">+ Add Dynamic Card</button>
+    </div>
+  </section>
+
+  <section id="algo" class="section">
+    <div class="section-head">
+      <div class="eyebrow">02 · ALGO-VIZ PRO</div>
+      <h2>Advanced Sorting Engine</h2>
+      <p>Four algorithms, live line-by-line code execution tracking, and strict cancellation tokens.</p>
+    </div>
+    
+    <div class="dashboard">
+      <div class="toolbar">
+        <div class="algorithm-group">
+          <label>SELECT ALGORITHM</label>
+          <div class="algorithm-buttons">
+            <button class="algo-btn active" data-algo="bubble">Bubble</button>
+            <button class="algo-btn" data-algo="selection">Selection</button>
+            <button class="algo-btn" data-algo="insertion">Insertion</button>
+            <button class="algo-btn" data-algo="merge">Merge</button>
+            <button class="algo-btn" data-algo="quick">Quick</button>
+          </div>
+        </div>
+        <div class="settings">
+          <div class="setting"><label for="size">SIZE <strong id="size-value">50</strong></label><input type="range" id="size" min="10" max="100" value="50"></div>
+          <div class="setting"><label for="speed">SPEED <strong id="speed-value">Fast</strong></label><input type="range" id="speed" min="1" max="100" value="80"></div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><span>COMPARISONS</span><strong id="comparisons">0</strong></div>
+        <div class="stat"><span>SWAPS</span><strong id="swaps">0</strong></div>
+        <div class="stat"><span>TIME</span><strong id="time">0.00s</strong></div>
+        <div class="stat"><span>COMPLEXITY</span><strong id="complexity">O(n²)</strong></div>
+      </div>
+
+      <div class="visualizer-container">
+        <div class="visualizer">
+          <div class="visualizer-heading">
+            <div><span class="live-indicator"></span><strong>ARRAY VISUALIZATION</strong></div>
+            <span id="array-count">50 ELEMENTS</span>
+          </div>
+          <div class="bars" id="canvas"></div>
+          <div class="legend">
+            <span><i class="blue"></i> Unsorted</span><span><i class="orange"></i> Comparing</span><span><i class="red"></i> Swapping/Overwriting</span><span><i class="green"></i> Sorted</span>
+          </div>
+        </div>
+
+        <div class="code-panel">
+          <div class="code-header">LIVE EXECUTION</div>
+          <pre id="code-viewer"><code class="language-javascript"></code></pre>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="primary-btn" id="start">▶ START SORTING</button>
+        <button class="secondary-btn" id="new-array">↻ NEW ARRAY</button>
+        <button class="secondary-btn" id="reset">RESET ENGINE</button>
+      </div>
+
+      <div class="algorithm-info">
+        <div>
+          <span class="eyebrow">DETAILS</span>
+          <h2 id="algo-title">Bubble Sort</h2>
+          <p id="algo-description">Repeatedly steps through the list, compares adjacent elements and swaps them if they are in the wrong order.</p>
+        </div>
+        <div class="complexities">
+          <div><span>BEST</span><strong id="best">O(n)</strong></div>
+          <div><span>AVERAGE</span><strong id="avg">O(n²)</strong></div>
+          <div><span>WORST</span><strong id="worst">O(n²)</strong></div>
+          <div><span>SPACE</span><strong id="space">O(1)</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="learn" class="section">
+    <div class="section-head">
+      <div class="eyebrow">03 · LEARN</div>
+      <h2>What you're seeing</h2>
+      <p>Two cheat-sheets for the two ideas this lab explores side by side.</p>
+    </div>
+
+    <div class="learn-grid">
+      <article class="learn-card">
+        <h3>GSAP Essentials</h3>
+        <ul>
+          <li><strong>gsap.to()</strong> — animate a property to a value</li>
+          <li><strong>gsap.from()</strong> — animate from a value to current</li>
+          <li><strong>timeline()</strong> — sequence multiple tweens</li>
+          <li><strong>ScrollTrigger</strong> — tie tweens to scroll position</li>
+          <li><strong>stagger</strong> — offset timing between many elements</li>
+        </ul>
+      </article>
+      <article class="learn-card">
+        <h3>Sorting Algorithms</h3>
+        <ul>
+          <li><strong>Bubble Sort</strong> — compare &amp; swap neighbors; O(n²)</li>
+          <li><strong>Selection Sort</strong> — pick the min, place it; O(n²)</li>
+          <li><strong>Insertion Sort</strong> — insert into sorted prefix; O(n²)</li>
+          <li><strong>Merge Sort</strong> — divide and conquer; O(n log n)</li>
+          <li><strong>Quick Sort</strong> — pivot partitioning; O(n log n)</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <footer><span>ALGO-MOTION LAB © 2026</span><span>BUILT WITH VANILLA JS & GSAP</span></footer>
+  <div class="cursor" id="cursor"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
